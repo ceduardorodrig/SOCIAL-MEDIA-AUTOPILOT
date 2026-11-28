@@ -34,7 +34,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: StenioSentinel — audit repository
-        uses: ceduardorodrig/STENIO-SENTINEL/.github/actions/stenio-check@v1
+        uses: ceduardorodrig/STENIO-SENTINEL/.github/actions/stenio-check@v2
         with:
           scope: all
           path: .
